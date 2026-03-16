@@ -20,7 +20,7 @@ public class UpdateQualificationService implements UpdateQualificationUseCase {
     }
 
     void updatePartially(Qualification qualification, UpdateQualificationCommand updateQualificationCommand){
-        if (updateQualificationCommand.id().isPresent())
-
+        if (updateQualificationCommand.title().isPresent())
+            qualification.setTitle(updateQualificationCommand.title().get());
     }
 }

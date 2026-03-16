@@ -9,6 +9,6 @@ public interface UpdateQualificationUseCase {
     Qualification execute(UUID id, UpdateQualificationCommand updateQualificationCommand);
 
     record UpdateQualificationCommand(
-            Optional<UUID> id
+            Optional<String> title
     ){}
 }
