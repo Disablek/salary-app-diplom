@@ -11,24 +11,24 @@ public abstract class BaseAuditingEntity implements Serializable {
 
     private UUID id;
 
-    private UUID updatedById;
+    private UUID updatedBy;
 
     private LocalDateTime updatedAt;
 
-    private final UUID createdById;
+    private final UUID createdBy;
 
     private final LocalDateTime createdAt;
 
-    public BaseAuditingEntity(UUID id, UUID updatedById, LocalDateTime updatedAt, UUID createdById, LocalDateTime createdAt) {
+    public BaseAuditingEntity(UUID id, UUID updatedBy, LocalDateTime updatedAt, UUID createdBy, LocalDateTime createdAt) {
         this.id = id;
-        this.updatedById = updatedById;
+        this.updatedBy = updatedBy;
         this.updatedAt = updatedAt;
-        this.createdById = createdById;
+        this.createdBy = createdBy;
         this.createdAt = createdAt;
     }
 
-    public UUID getCreatedById() {
-        return createdById;
+    public UUID getCreatedBy() {
+        return createdBy;
     }
 
     public LocalDateTime getCreatedAt() {
@@ -43,12 +43,12 @@ public abstract class BaseAuditingEntity implements Serializable {
         this.id = id;
     }
 
-    public UUID getUpdatedById() {
-        return updatedById;
+    public UUID getUpdatedBy() {
+        return updatedBy;
     }
 
-    public void setUpdatedById(UUID updatedById) {
-        this.updatedById = updatedById;
+    public void setUpdatedBy(UUID updatedBy) {
+        this.updatedBy = updatedBy;
     }
 
     public LocalDateTime getUpdatedAt() {
