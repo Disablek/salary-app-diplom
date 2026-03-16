@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Salary-app-diplom.iml" filepath="$PROJECT_DIR$/Salary-app-diplom.iml" />
+      <module fileurl="file://$PROJECT_DIR$/api-gateway.iml" filepath="$PROJECT_DIR$/api-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/api-gateway.main.iml" filepath="$PROJECT_DIR$/.idea/modules/api-gateway.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/api-gateway.test.iml" filepath="$PROJECT_DIR$/.idea/modules/api-gateway.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/employee-service.iml" filepath="$PROJECT_DIR$/employee-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/adapter/employee-service.adapter.iml" filepath="$PROJECT_DIR$/.idea/modules/adapter/employee-service.adapter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/adapter/employee-service.adapter.main.iml" filepath="$PROJECT_DIR$/.idea/modules/adapter/employee-service.adapter.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/adapter/employee-service.adapter.test.iml" filepath="$PROJECT_DIR$/.idea/modules/adapter/employee-service.adapter.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/application/employee-service.application.iml" filepath="$PROJECT_DIR$/.idea/modules/application/employee-service.application.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/application/employee-service.application.main.iml" filepath="$PROJECT_DIR$/.idea/modules/application/employee-service.application.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/application/employee-service.application.test.iml" filepath="$PROJECT_DIR$/.idea/modules/application/employee-service.application.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bootstrap/employee-service.bootstrap.iml" filepath="$PROJECT_DIR$/.idea/modules/bootstrap/employee-service.bootstrap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bootstrap/employee-service.bootstrap.main.iml" filepath="$PROJECT_DIR$/.idea/modules/bootstrap/employee-service.bootstrap.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bootstrap/employee-service.bootstrap.test.iml" filepath="$PROJECT_DIR$/.idea/modules/bootstrap/employee-service.bootstrap.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/domain/employee-service.domain.iml" filepath="$PROJECT_DIR$/.idea/modules/domain/employee-service.domain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/domain/employee-service.domain.main.iml" filepath="$PROJECT_DIR$/.idea/modules/domain/employee-service.domain.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/domain/employee-service.domain.test.iml" filepath="$PROJECT_DIR$/.idea/modules/domain/employee-service.domain.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/employee-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/employee-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/employee-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/employee-service.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/service-registry.iml" filepath="$PROJECT_DIR$/service-registry.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/service-registry.main.iml" filepath="$PROJECT_DIR$/.idea/modules/service-registry.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/service-registry.test.iml" filepath="$PROJECT_DIR$/.idea/modules/service-registry.test.iml" />
+    </modules>
+  </component>
+</project>

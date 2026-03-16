@@ -20,7 +20,6 @@ target/
 **/build/
 out/
 *.proto
-**/.idea/
 
 # Maven
 pom.xml.tag

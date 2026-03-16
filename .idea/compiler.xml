@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="api-gateway" target="21" />
+      <module name="api-gateway.main" target="21" />
+      <module name="api-gateway.test" target="21" />
+      <module name="employee-service" target="21" />
+      <module name="employee-service.adapter" target="21" />
+      <module name="employee-service.adapter.main" target="21" />
+      <module name="employee-service.adapter.test" target="21" />
+      <module name="employee-service.application" target="21" />
+      <module name="employee-service.application.main" target="21" />
+      <module name="employee-service.application.test" target="21" />
+      <module name="employee-service.bootstrap" target="21" />
+      <module name="employee-service.bootstrap.main" target="21" />
+      <module name="employee-service.bootstrap.test" target="21" />
+      <module name="employee-service.domain" target="21" />
+      <module name="employee-service.domain.main" target="21" />
+      <module name="employee-service.domain.test" target="21" />
+      <module name="employee-service.main" target="21" />
+      <module name="employee-service.test" target="21" />
+      <module name="service-registry" target="21" />
+      <module name="service-registry.main" target="21" />
+      <module name="service-registry.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="api-gateway" options="-parameters" />
+      <module name="api-gateway.main" options="-parameters" />
+      <module name="api-gateway.test" options="-parameters" />
+      <module name="employee-service.adapter" options="-parameters" />
+      <module name="employee-service.adapter.main" options="-parameters" />
+      <module name="employee-service.adapter.test" options="-parameters" />
+      <module name="employee-service.application" options="-parameters" />
+      <module name="employee-service.application.main" options="-parameters" />
+      <module name="employee-service.application.test" options="-parameters" />
+      <module name="employee-service.bootstrap" options="-parameters -parameters" />
+      <module name="employee-service.bootstrap.main" options="-parameters -parameters" />
+      <module name="employee-service.bootstrap.test" options="-parameters -parameters" />
+      <module name="employee-service.domain" options="-parameters" />
+      <module name="employee-service.domain.main" options="-parameters" />
+      <module name="employee-service.domain.test" options="-parameters" />
+      <module name="service-registry" options="-parameters" />
+      <module name="service-registry.main" options="-parameters" />
+      <module name="service-registry.test" options="-parameters" />
+    </option>
+  </component>
+</project>
